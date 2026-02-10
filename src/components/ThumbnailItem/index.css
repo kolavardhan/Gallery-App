@@ -1,0 +1,14 @@
+.tb-item {
+  margin-right: 15px;
+}
+
+.tb-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.inactive {
+  opacity: 0.5;
+}

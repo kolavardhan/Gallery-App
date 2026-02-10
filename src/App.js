@@ -1,5 +1,7 @@
+import Gallery from './components/Gallery'
+
 function App() {
-  return <h1>Hello</h1>;
+  return <Gallery/>;
 }
 
 export default App;
